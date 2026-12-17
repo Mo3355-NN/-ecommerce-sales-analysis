@@ -1,0 +1,17 @@
+*.db
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Original dataset
+data/Online Retail.xlsx
+
+# SQLite database
+ecommerce.db
+
+# Temporary files
+.DS_Store
+Thumbs.db
