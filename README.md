@@ -120,24 +120,24 @@ Sales = Quantity × UnitPrice
 
 8.1 月度销售趋势
 
-"Monthly Sales Trend" (images/monthly_sales_trend.png)
+![Monthly Sales Trend](images/monthly_sales_trend.png)
 
 8.2 商品销售额 TOP 10
 
-"Top 10 Products" (images/top10_products.png)
+![Top 10 Products](images/top10_products.png)
 
 8.3 普通商品销售额 TOP 10
 
-"Top 10 Normal Products" (images/top10_normal_products.png)
+![Top 10 Normal Products](images/top10_normal_products.png)
 
 8.4 国家销售额 TOP 10
 
-"Top 10 Countries" (images/top10_countries.png)
+![Top 10 Countries](images/top10_countries.png)
 
 8.5 客户消费额 TOP 10
 
-"Top 10 Customers" (images/top10_customers.png)
+![Top 10 Customers](images/top10_customers.png)
 
 8.6 客户价值分层
 
-"Customer Level Contribution" (images/customer_level_contribution.png)
+![Customer Level Contribution](images/customer_level_contribution.png)
